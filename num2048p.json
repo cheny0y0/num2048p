@@ -1,0 +1,85 @@
+{
+  "h_border": "-",
+  "v_border": "|",
+  "cross_border": "+",
+  "blank_skin": " ",
+  "block_add_function": {
+    "operation": "*",
+    "left": {
+      "operation": "get_trusted",
+      "name": "x"
+    },
+    "right": 2
+  },
+  "score_merge_function": {
+    "operation": "+",
+    "left": {
+      "operation": "get_trusted",
+      "name": "original_score"
+    },
+    "right": {
+      "operation": "*",
+      "left": {
+        "operation": "get_trusted",
+        "name": "x"
+      },
+      "right": 2
+    }
+  },
+  "first_generate_order": [
+    {
+      "key": {
+        "operation": "call",
+        "callable": {
+          "operation": "get_trusted",
+          "name": "tuple"
+        },
+        "args": [
+          [
+            1,
+            1
+          ]
+        ]
+      },
+      "value": 4
+    },
+    {
+      "key": {
+        "operation": "call",
+        "callable": {
+          "operation": "get_trusted",
+          "name": "tuple"
+        },
+        "args": [
+          [
+            2,
+            2
+          ]
+        ]
+      },
+      "value": 1
+    }
+  ],
+  "next_generate_order": [
+    {
+      "key": 1,
+      "value": 4
+    },
+    {
+      "key": 2,
+      "value": 1
+    }
+  ],
+  "initial_score": 0,
+  "identity_check": {
+    "operation": "==",
+    "left": {
+      "operation": "get_trusted",
+      "name": "x"
+    },
+    "right": {
+      "operation": "get_trusted",
+      "name": "y"
+    }
+  }
+}
